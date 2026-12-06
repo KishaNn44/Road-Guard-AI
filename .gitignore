@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+
+# Database
+*.db
+
+# Uploads
+backend/uploads/
+uploads/
+
+# Generated reports
+*.pdf
+
+# YOLO Models
+backend/models/
+models/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Environment
+.env
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
